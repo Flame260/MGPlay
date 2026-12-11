@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class EnemyShip : MonoBehaviour
 {
+    public int points = 100;
     public int health = 1;
     public float speed = 3f;
     public float swayAmount = 0f;
@@ -136,6 +137,10 @@ public class EnemyShip : MonoBehaviour
 
     void Die()
     {
+        if(ScoreManager.Instance != null)
+        {
+            ScoreManager.Instance.AddScore(points);
+        }
         AudioManager.Instance.Play(AudioManager.Instance.enemyDieSound, 0.6f);
         if (drops.Length > 0 && Random.value < dropChance)
         {
@@ -147,6 +152,7 @@ public class EnemyShip : MonoBehaviour
             Instantiate(explosionPrefab, transform.position, Quaternion.identity);
         }
         Destroy(gameObject);
+        
     }
 
     void OnTriggerEnter(Collider other)

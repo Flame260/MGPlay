@@ -24,6 +24,11 @@ public class GameManager2 : MonoBehaviour
     {
         if (ended) return;
         ended = true;
+
+        if (ScoreManager.Instance != null)
+        {
+            ScoreManager.Instance.ShowFinalScore();
+        }
         AudioManager.Instance.Play(AudioManager.Instance.gameOverSound, 1f);
         gameOverUI.SetActive(true);
         Time.timeScale = 0f;
@@ -53,7 +58,7 @@ public class GameManager2 : MonoBehaviour
     public void LoadMenu()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene("Menu");
+        SceneManager.LoadScene("Test");
     }
 }
 

@@ -39,6 +39,13 @@ public class Bullet : MonoBehaviour
                 enemy.TakeDamage(1);
                 Destroy(gameObject);
             }
+
+            Boss boss = other.GetComponent<Boss>();
+            if (boss != null)
+            {
+                boss.TakeDamage(1);
+                Destroy(gameObject);
+            }
         }
         else
         {

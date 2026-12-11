@@ -154,6 +154,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 674aad37cf789eb48bb441fde32a4cdc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
+  points: 100
   health: 10
   speed: 1
   swayAmount: 2
@@ -162,9 +163,13 @@ MonoBehaviour:
   fireInterval: 0.1
   aimAtPlayer: 1
   drops:
+  - {fileID: 5195483854610077732, guid: 6bad0957cce3db94a8b5cfc5e7a96516, type: 3}
+  - {fileID: 5195483854610077732, guid: 8bd30cbdf9f0b974bb3b8122dc4db028, type: 3}
   - {fileID: 5195483854610077732, guid: f3aabd93a07770046908ec6615d08718, type: 3}
+  - {fileID: 5195483854610077732, guid: fb19b1eebe2bf174ca55364c926250a6, type: 3}
+  - {fileID: 5195483854610077732, guid: 1f728359572fd2d4384f79916a54de5d, type: 3}
   - {fileID: 4515356006734376744, guid: b83a5f3939c413441bd0ac2f96bbb5aa, type: 3}
-  dropChance: 2
+  dropChance: 0.4
   explosionPrefab: {fileID: 2314285221922081822, guid: e3e7e85d90420dd45bb0bfd6a38cbd40, type: 3}
   pattern: 4
   bulletCount: 1
